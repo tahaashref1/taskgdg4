@@ -1,0 +1,218 @@
+*{
+    margin: 0;
+}
+body{
+    background: black;
+}
+.header{
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url(../images/background.png);
+    background-size: cover;
+    height: 700px;
+    width: 100%;
+}
+.mix{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 100%;
+    position: absolute;
+    top: 0;
+    padding-top: 5px;
+}
+.tbt{
+    font-family: "Caveat", serif;
+    color: #fff;
+    font-size: 50px;
+    font-weight: 900;
+    text-align: center;
+}
+.text h1{
+    font-family: "Caveat", serif;
+    color: #fff;
+    font-size: 30px;
+    font-weight: 900;
+}
+.nav a{
+    color: #fff;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 16px;
+    font-weight: 600;
+}
+.nav a:hover{
+    text-decoration: underline;
+}
+.flower{
+    font-family: "Nunito", serif;
+    font-size: 100px;
+    color: #fee;
+}
+.mixee{
+    display: flex;
+    margin-top: 5px;
+}
+.product{
+    display: flex;
+    background: #f9e4e3;
+    width: 50%;
+    height: 40%;
+}
+.texts{
+    margin-top: 10px;
+    margin-left: 60px;
+    text-align: center;
+}
+.product img{
+    width: 200px;
+    height: 200px;
+}
+.product h2{
+    font-family: "Nunito", serif;
+    font-size: 25px;
+    margin-left: 10px;
+    color: #c80e72;
+}
+.product span{
+    font-family: "Nunito", serif;
+    font-weight: 800;
+    margin-left: 10px;
+    color: #c80e72;
+}
+.product button{
+    background: #c80e72;
+    color: #fff;
+    border: none;
+    padding: 10px;
+    border-radius: 25px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+.product button:hover{
+    background: white;
+    color: black;
+}
+.deliver{
+    text-align: center;
+    color: #fff;
+    width: 50%;
+}
+.deliver h3{
+    font-family: "Nunito", serif;
+    color: #f9e4e3;
+}
+.deliver .second{
+    font-family: "Nunito", serif;
+    color: #c80e72;
+}
+.deliver .first{
+    font-family: "Nunito", serif;
+    color: #666;
+}
+.deliver img{
+    width: 50px;
+    height: 50px;
+}
+.mixeee{
+    display: flex;
+    justify-content: space-evenly;
+    width: 100%;
+}
+.daily{
+    margin-left: 5px;
+    font-family: "Nunito", serif;
+    color: #fff;
+}
+.mixeee img{
+    width: 75%;
+}
+.spans{
+    font-family: "Caveat", serif;
+    font-size: 20px;
+    display: flex;
+    justify-content: space-around;
+    color: #fff;
+}
+.offer{
+    text-decoration: line-through;
+    color: #ccc;
+}
+.products{
+    text-align: center;
+}
+.content{
+    position: absolute;
+    background: #00000043;
+    height: 100%;
+    top: 100%;
+    left: 50px;
+    width: 76%;
+    text-align: center;
+    color: #fff;
+    transition: 0.5s;
+}
+.container{
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+}
+.container:hover .content{
+    top: 0;
+}
+.btn{
+    background: #c80e72;
+    color: #fff;
+    border: none;
+    padding: 10px;
+    border-radius: 25px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+.btn:hover{
+    background: white;
+    color: black;
+}
+.sticky{
+    height: 500px;
+    width: 100%;
+    background-image: url(../images/lizzie-BqYoSL76lGo-unsplash\ 2.png);
+    background-attachment: fixed;
+    background-size: cover;
+    background-position:center ;
+}
+.lists{
+    color: #fff;
+    display: flex;
+    justify-content: space-around;
+    padding: 20px 0;
+}
+.list1, .list2, .list3, .list4{
+    font-family: "Nunito", serif;
+}
+.list1 h3, .list2 h3, .list3 h3, .list4 h3{
+    margin-bottom: 10px;
+}
+.list1 ul, .list2 ul, .list3 ul, .list4 ul{
+    list-style: none;
+}
+.list1 ul li, .list2 ul li, .list3 ul li, .list4 ul li{
+    color: #666;
+    margin-bottom: 8px;
+    cursor: pointer;
+}
+.list1 ul li:hover, .list2 ul li:hover, .list3 ul li:hover, .list4 ul li:hover{
+    color: #fff;
+}
+.icons{
+    display: flex;
+    justify-content: center;
+}
+.icons img{
+    width: 40px;
+    height: 40px;
+    margin: 10px;
+    cursor: pointer;
+}
